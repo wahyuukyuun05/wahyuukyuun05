@@ -14,7 +14,7 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Generate GitHub Stats (Dark)
         uses: stats-organization/github-readme-stats-action@v2
@@ -52,12 +52,43 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
+      - name: Generate Pac-Man Contribution Graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: "pacman"
+          player_style: "opportunistic"
+          hide_month_labels: "false"
+
+      - name: Collect Pac-Man SVGs
+        run: |
+          mkdir -p profile
+          ls -la dist/
+          cp dist/pacman-contribution-graph-dark.svg profile/pacman-dark.svg
+          cp dist/pacman-contribution-graph.svg profile/pacman-light.svg
+          rm -rf dist
+
+      - name: Generate 3D Isometric Contribution Graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Collect 3D Isometric SVGs
+        run: |
+          mkdir -p profile
+          ls -la profile-3d-contrib/
+          cp profile-3d-contrib/profile-night-view.svg profile/contrib-3d-dark.svg
+          cp profile-3d-contrib/profile-green-animate.svg profile/contrib-3d-light.svg
+          rm -rf profile-3d-contrib
+
       - name: Commit updated SVG cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update GitHub profile stats cards"
+            git commit -m "chore: update GitHub profile stats, Pac-Man, and 3D contribution SVGs"
             git push
           fi

@@ -1,0 +1,48 @@
+<svg width="420" height="156" viewBox="0 0 420 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="qxLightTitle qxLightDesc">
+  <title id="qxLightTitle">Quest 01: xdown</title>
+  <desc id="qxLightDesc">Standalone Android X/Twitter video and audio downloader powered by yt-dlp, FFmpeg and WebView cookie extractor.</desc>
+  <defs>
+    <linearGradient id="qxBgLight" x1="0" y1="0" x2="420" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F6F8FA" />
+    </linearGradient>
+    <linearGradient id="qxAccentLight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9A6700" stop-opacity="0.2" />
+    </linearGradient>
+    <clipPath id="qxClipLight">
+      <rect x="2" y="2" width="416" height="152" rx="10" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="2" y="2" width="416" height="152" rx="10" fill="url(#qxBgLight)" stroke="#D0D7DE" stroke-width="1.2" />
+  <rect x="2" y="2" width="416" height="3" fill="url(#qxAccentLight)" clip-path="url(#qxClipLight)" />
+
+  <!-- Corner brackets -->
+  <g stroke="#9A6700" stroke-width="1.5" stroke-linecap="round" opacity="0.65">
+    <path d="M 10 22 L 10 12 L 20 12" />
+    <path d="M 400 144 L 410 144 L 410 134" />
+  </g>
+
+  <!-- Header row -->
+  <text x="22" y="30" class="mono" font-size="10" font-weight="700" letter-spacing="0.9" fill="#9A6700">QUEST 01  ·  ANDROID UTILITY</text>
+  <rect x="342" y="16" width="56" height="20" rx="10" fill="#DAFBE1" stroke="#1A7F37" stroke-opacity="0.55" stroke-width="1" />
+  <text x="370" y="30" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#1A7F37">PUBLIC</text>
+
+  <!-- Title -->
+  <text x="22" y="60" class="sans" font-size="20" font-weight="700" fill="#1F2328">xdown</text>
+
+  <!-- Description -->
+  <text x="22" y="83" class="sans" font-size="12" fill="#59636E">Standalone Android X/Twitter video &amp; audio downloader</text>
+  <text x="22" y="101" class="sans" font-size="12" fill="#59636E">powered by yt-dlp, FFmpeg &amp; WebView cookie extractor.</text>
+
+  <!-- Footer divider + metadata -->
+  <line x1="22" y1="117" x2="398" y2="117" stroke="#E1E6EC" stroke-width="1" />
+  <circle cx="27" cy="134" r="4.5" fill="#7C3AED" />
+  <text x="38" y="138" class="mono" font-size="10.5" fill="#1F2328">Kotlin</text>
+  <text x="86" y="138" class="mono" font-size="10" fill="#6E7781">·  yt-dlp  ·  FFmpeg</text>
+  <text x="392" y="138" text-anchor="end" class="mono" font-size="10" font-weight="700" letter-spacing="0.5" fill="#9A6700">VIEW REPO &#8594;</text>
+</svg>
