@@ -22,8 +22,8 @@ Outside coursework and formal engineering tasks, I spend my time on **English-to
 
 | Domain | Languages & Tools |
 | :--- | :--- |
-| **Mobile** | Flutter, Dart, Android (APK), SQLite |
-| **Backend & Scripting** | Python, Flask, NumPy, Pandas |
+| **Mobile** | Flutter, Dart, Kotlin, Android (APK), SQLite |
+| **Backend & Scripting** | Python, Flask, TypeScript, NumPy, Pandas |
 | **Embedded & Hardware** | C/C++, ESP32, Arduino, Raspberry Pi, MQTT |
 | **Tools & Environment** | Linux, Git, Docker, Cloudflare |
 
@@ -32,8 +32,16 @@ Outside coursework and formal engineering tasks, I spend my time on **English-to
 ### Activity
 
 <p align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=wahyuukyuun05&show_icons=true&hide_border=true&bg_color=00000000&title_color=E6EDF3&icon_color=9CA3AF&text_color=8B949E" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wahyuukyuun05&layout=compact&hide_border=true&bg_color=00000000&title_color=E6EDF3&text_color=8B949E" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+    <img height="160" src="./profile/stats-dark.svg" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+    <img height="160" src="./profile/top-langs-dark.svg" alt="Top Languages" />
+  </picture>
 </p>
 
 ---
