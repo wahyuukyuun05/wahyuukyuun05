@@ -53,7 +53,7 @@ Telecommunications Engineering student at **Politeknik Elektronika Negeri Suraba
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/trophy-releases-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile/trophy-releases-light.svg" />
-    <img width="160" src="./profile/trophy-releases-dark.svg" alt="Releases: 2 (Bronze)" />
+    <img width="160" src="./profile/trophy-releases-dark.svg" alt="Releases: 3 (Bronze)" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/trophy-prs-dark.svg" />
@@ -66,9 +66,9 @@ Telecommunications Engineering student at **Politeknik Elektronika Negeri Suraba
 ### Recent activity
 
 <!-- activity:start -->
+- [**WhySound**](https://github.com/wahyuukyuun05/WhySound): [Released v1.0](https://github.com/wahyuukyuun05/WhySound/releases/tag/v1.0), 1 Jan 2027
 - [**WhySound**](https://github.com/wahyuukyuun05/WhySound): [Add the WhySound v1.0 APK (arm64)](https://github.com/wahyuukyuun05/WhySound/commit/2ceada6f37254eb58188117a0b78ea4ed00d0ab4), 1 Jan 2027
 - [**WhySound**](https://github.com/wahyuukyuun05/WhySound): [Stop tracking .flutter-plugins-dependencies](https://github.com/wahyuukyuun05/WhySound/commit/e6a4e9e84c8b4880873511485ba1b37e77c70c5d), 1 Jan 2027
-- [**WhySound**](https://github.com/wahyuukyuun05/WhySound): [Reject YouTube streams that stop after the first megabyte](https://github.com/wahyuukyuun05/WhySound/commit/d7f8ee090d68214be0756e12cc151f2717b49e2d), 1 Jan 2027
 - [**xdown**](https://github.com/wahyuukyuun05/xdown): [Released v2.0](https://github.com/wahyuukyuun05/xdown/releases/tag/v2.0), 23 Dec 2026
 <!-- activity:end -->
 
