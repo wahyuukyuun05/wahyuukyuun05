@@ -83,12 +83,18 @@ jobs:
           cp profile-3d-contrib/profile-green-animate.svg profile/contrib-3d-light.svg
           rm -rf profile-3d-contrib
 
-      - name: Commit updated SVG cards
+      - name: Build quest cards, trophies, and recent activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: python3 scripts/build_profile.py
+
+      - name: Commit updated profile
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
+          git add profile/*.svg README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update GitHub profile stats, Pac-Man, and 3D contribution SVGs"
+            git commit -m "chore: update profile graphics and recent activity"
             git push
           fi
